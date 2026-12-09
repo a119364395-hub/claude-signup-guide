@@ -58,7 +58,7 @@ SixtyNet 的 VPS 入口是作者提供的推广链接，可能涉及平台邀请
 
 **AT&T纯净家宽：300 元。** 如需购买，请通过微信联系群主。微信号：`moyu77766`。可以直接搜索微信号，也可以扫描下方二维码添加群主。
 
-<img src="assets/group-owner-wechat.jpg" alt="群主微信二维码，微信号 moyu77766" width="320">
+<img src="assets/group-owner-wechat.jpg" alt="群主微信二维码，微信号 M111999D" width="320">
 
 购买前请向群主确认可用地区、有效期和售后条件。收到连接资料后，按所用代理客户端的说明配置并测试；不要在群聊中公开连接密码。
 

@@ -23,8 +23,8 @@
 | 环境部署与检测：CCBaga | [项目地址](https://github.com/liseami/CCBaga) · [官方安装包](https://github.com/liseami/CCBaga/releases/latest) |
 | Claude 注册、登录 | [claude.ai](https://claude.ai/) |
 | Claude 官方套餐与价格 | [查看套餐](https://claude.com/pricing) |
-| VPS 购买：SixtyNet | [打开 VPS 购买推广链接](https://sixtynet.net/aff.php?aff=351) |
-| AT&T纯净家宽（300 元） | [联系群主购买](#联系群主购买) · 微信号：`moyu77766` |
+| VPS 购买：SixtyNet | [打开 VPS 购买推广链接](https://sixtynet.net) |
+| AT&T纯净家宽（300 元） | [联系群主购买](#联系群主购买) · 微信号：`M111999D` |
 
 SixtyNet 的 VPS 入口是作者提供的推广链接，可能涉及平台邀请或推广权益，具体规则以平台页面为准。本教程独立维护，与 Anthropic、SixtyNet 没有官方隶属关系。
 
@@ -56,9 +56,9 @@ SixtyNet 的 VPS 入口是作者提供的推广链接，可能涉及平台邀请
 
 #### 联系群主购买
 
-**AT&T纯净家宽：300 元。** 如需购买，请通过微信联系群主。微信号：`moyu77766`。可以直接搜索微信号，也可以扫描下方二维码添加群主。
+**AT&T纯净家宽：300 元。** 如需购买，请通过微信联系群主。微信号：`M111999D`。可以直接搜索微信号，也可以扫描下方二维码添加群主。
 
-<img src="assets/group-owner-wechat.jpg" alt="群主微信二维码，微信号 moyu77766" width="320">
+<img src="assets/group-owner-wechat.jpg" alt="群主微信二维码，微信号 M111999D" width="320">
 
 购买前请向群主确认可用地区、有效期和售后条件。收到连接资料后，按所用代理客户端的说明配置并测试；不要在群聊中公开连接密码。
 
@@ -145,33 +145,3 @@ CCBaga-B 的检测结果不代表普通 Chrome、Edge 或其他客户端的环�
 可以把这份教程的 GitHub 链接或全文发给你正在使用的 AI，再复制下面这段话：
 
 > 请按这份教程用中文陪我注册或登录 Claude，并在我需要时指导网页订阅。先问我有没有 Claude 账号、是否已有可用银行卡；已有的步骤直接跳过。每次只讲一个操作，等我回复看到的页面后再继续。开始注册或登录 Claude 前，先带我从官方 Releases 安装 CCBaga，按需配置网络，并确认系统网络连接和代理／TUN 客户端的 IPv6 已关闭。关闭 IPv6 是本教程的前置要求，未完成时不要继续注册或登录。随后在 CCBaga-B 中完成环境实测，再在同一浏览器继续操作。已有可用网络时跳过服务器部署；需要购买 VPS 时，给我教程中的 SixtyNet VPS 购买链接，先核对套餐是否符合 Network Skill 的要求，再由我本人决定和购买。如需部署，先核对官方 Network Skill 的条件和具体服务器变更，再由我本人确认。检测通过不代表保证注册成功或不封号。需要购买 IP 时，告诉我 AT&T纯净家宽的价格是 300 元，可联系群主购买（微信号：moyu77766），二维码见第 2.2 节。不确定的按钮和页面请先问我，不要编造。不要向我索取完整卡号、CVV、密码、验证码或身份证件，也不要生成虚假账单地址。付款前提醒我核对金额和续费条件，由我本人确认支付。
-
-## 6. 后续补充实测记录
-
-本版根据公开资料整理，**尚未进行真实账号注册和 Claude 扣款测试**。欢迎补充脱敏截图和实测结果；一次成功仅代表当次记录。
-
-```text
-实测日期：
-使用平台：Claude 网页
-套餐与付款周期：
-卡片名称／卡种（不填卡号）：
-账单币种及实际扣款金额：
-网络产品类型（不填代理密码）：
-CCBaga 版本与环境检测结果（脱敏）：
-IPv6 是否已关闭并核实：
-结果：成功／失败／待确认
-报错原文（去除个人信息）：
-补充说明：
-```
-
-## 7. 如何修改这份教程
-
-仓库维护者可以直接点 [在线编辑 README](https://github.com/moyu77766/claude-signup-guide/edit/main/README.md)，修改文字后先看 **Preview**，再点 **Commit changes** 保存。其他读者可以提交 Issue 或 Pull Request 补充经验。[GitHub 官方编辑说明](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
-
-补充截图前，请遮挡邮箱、完整卡号、安全码、身份证件、验证码、登录令牌及代理认证信息。
-
----
-
-资料核对日期：**2026 年 11 月 9 日**；CCBaga 流程补充：**2026 年 11 月 10 日**。平台页面与规则可能变化，请以实际操作时的官方说明和结账页面为准。
-
-作者：**moyu77766**。本文采用 [CC BY 4.0（知识共享署名 4.0 国际）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 许可，转载或修改请注明作者、来源和所作修改。第三方商标及平台内容归其权利人所有。
